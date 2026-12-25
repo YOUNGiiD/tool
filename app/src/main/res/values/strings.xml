@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">识题助手</string>
+    <string name="capture_channel_name">悬浮识题服务</string>
+    <string name="capture_channel_desc">保持屏幕识别与悬浮窗运行的前台通知</string>
+    <string name="capture_notif_title">识题助手运行中</string>
+    <string name="capture_notif_text">点击悬浮球即可识别当前题目并高亮答案</string>
+</resources>
